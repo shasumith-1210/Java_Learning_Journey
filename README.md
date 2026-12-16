@@ -94,9 +94,9 @@ Mini Projects
 | Loops | ✅ Completed |
 | Methods | ✅ Completed |
 | Arrays | ✅ Completed |
-| Strings | ⏳ In Progress |
-| Object-Oriented Programming | ⏳ Upcoming |
-| Exception Handling | ⏳ Upcoming |
+| Strings | ✅ Completed |
+| Object-Oriented Programming | ✅ Completed  |
+| Exception Handling | ⏳ In Progress |
 | Collections Framework | ⏳ Upcoming |
 | File Handling | ⏳ Upcoming |
 | Mini Projects | ⏳ Upcoming |
