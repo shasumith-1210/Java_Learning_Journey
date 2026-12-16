@@ -74,9 +74,9 @@ Mini Projects
 | 🔀 **[02_Conditionals](./02_Conditionals)** | if, if-else, nested if, switch, ternary operator | ✅ |
 | 🔁 **[03_Loops](./03_Loops)** | for, while, do-while, break & continue | ✅ |
 | 🛠️ **[04_Methods](./04_Methods)** | Methods, Parameters, Return Types & Method Overloading | ✅ |
-| 📦 **[05_Arrays](./05_Arrays)** | One-Dimensional & Two-Dimensional Arrays | ⏳ |
-| 🔤 **[06_Strings](./06_Strings)** | String Methods & StringBuilder | ⏳ |
-| 🧩 **[07_OOP](./07_OOP)** | Classes, Objects, Inheritance, Polymorphism, Abstraction & Encapsulation | ⏳ |
+| 📦 **[05_Arrays](./05_Arrays)** | One-Dimensional & Two-Dimensional Arrays | ✅ |
+| 🔤 **[06_Strings](./06_Strings)** | String Methods & StringBuilder |✅ |
+| 🧩 **[07_OOP](./07_OOP)** | Classes, Objects, Inheritance, Polymorphism, Abstraction & Encapsulation | ✅ |
 | ⚠️ **[08_Exception_Handling](./08_Exception_Handling)** | Exception Handling & Custom Exceptions | ⏳ |
 | 📚 **[09_Collections](./09_Collections)** | List, Set, Queue, Stack & Map | ⏳ |
 | 💾 **[10_File_Handling](./10_File_Handling)** | Reading & Writing Files | ⏳ |
