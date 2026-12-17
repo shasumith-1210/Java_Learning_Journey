@@ -77,7 +77,7 @@ Mini Projects
 | 📦 **[05_Arrays](./05_Arrays)** | One-Dimensional & Two-Dimensional Arrays | ✅ |
 | 🔤 **[06_Strings](./06_Strings)** | String Methods & StringBuilder |✅ |
 | 🧩 **[07_OOP](./07_OOP)** | Classes, Objects, Inheritance, Polymorphism, Abstraction & Encapsulation | ✅ |
-| ⚠️ **[08_Exception_Handling](./08_Exception_Handling)** | Exception Handling & Custom Exceptions | ⏳ |
+| ⚠️ **[08_Exception_Handling](./08_Exception_Handling)** | Exception Handling & Custom Exceptions | ✅ |
 | 📚 **[09_Collections](./09_Collections)** | List, Set, Queue, Stack & Map | ⏳ |
 | 💾 **[10_File_Handling](./10_File_Handling)** | Reading & Writing Files | ⏳ |
 | 🚀 **[11_Mini_Projects](./11_Mini_Projects)** | Console-Based Java Projects | ⏳ |
@@ -96,8 +96,8 @@ Mini Projects
 | Arrays | ✅ Completed |
 | Strings | ✅ Completed |
 | Object-Oriented Programming | ✅ Completed  |
-| Exception Handling | ⏳ In Progress |
-| Collections Framework | ⏳ Upcoming |
+| Exception Handling | ✅ Completed |
+| Collections Framework | ⏳ In Progress |
 | File Handling | ⏳ Upcoming |
 | Mini Projects | ⏳ Upcoming |
 
