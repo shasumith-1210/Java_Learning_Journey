@@ -1,88 +1,127 @@
-# 06 - Strings
+# 📦 Strings in Java
 
-A practical Java module covering String fundamentals, important String APIs, mutable text classes, tokenization, and real-world text-processing programs.
+<p align="center">
+  <strong>Learn • Practice • Apply</strong>
+</p>
 
-## What You'll Learn
+<p align="center">
+  This module explores Java Strings, their methods, manipulation techniques, and practical applications.
+</p>
 
-- String creation, immutability, comparison, and concatenation
-- Important methods of `String`
-- `StringBuffer` and `StringBuilder` methods
-- Formatting and conversion
-- `StringTokenizer` and `Character` utility methods
-- Practical text processing through mini programs
+---
 
-## Concepts
+## 📖 What You'll Learn
 
-| File | Coverage |
-|---|---|
-| StringIntroduction.java | String basics and length |
-| StringDeclarationAndInitialization.java | Literals, constructors, empty and blank strings |
-| StringImmutability.java | Immutable objects and reassignment |
-| StringComparison.java | Content, reference, and lexicographical comparison |
-| StringMethods.java | Searching, extraction, replacement, whitespace, splitting, formatting, and more |
-| StringConcatenation.java | `+`, `concat()`, and `join()` |
-| StringBufferDemo.java | Mutable and synchronized character sequences |
-| StringBuilderDemo.java | Mutable character sequences and capacity |
-| StringFormatting.java | Format specifiers and formatted output |
-| StringConversion.java | String-to-primitive and primitive-to-String conversion |
-| StringTokenizerDemo.java | Tokenization, delimiters, and enumeration methods |
-| CharacterMethodsDemo.java | Character classification, conversion, and code points |
-| CommonMistakes.java | Common String errors and safe practices |
+- Understanding Strings in Java
+- String Creation and Initialization
+- String Immutability
+- String Comparison
+- String Concatenation
+- String Methods
+- StringBuilder and StringBuffer
+- Character Methods
+- StringTokenizer
+- Common String Mistakes
 
-## Practice Programs
+---
 
-| File | Description |
-|---|---|
-| CustomerSupportTicketFormatter.java | Clean and format support-ticket details |
-| ContactInformationManager.java | Normalize and check contact details |
-| ProductSKUFormatter.java | Generate consistent product SKUs |
-| PasswordPolicyChecker.java | Check basic password rules |
-| CSVStudentRecordParser.java | Parse a simple CSV-style student record |
-| ApplicationLogAnalyzer.java | Count application log severity levels |
-| ChatMessageFormatter.java | Format chat messages and detect sample blocked words |
-| InvoiceTextGenerator.java | Generate a formatted invoice |
-| WebsiteAddressInspector.java | Inspect basic components of a website address |
-| SurveyResponseAnalyzer.java | Classify simple survey feedback |
+# 📚 Concepts
 
-## Folder Structure
+| No. | Topic | Description |
+|:---:|-------|-------------|
+| 01 | String Introduction | Understand Strings, their creation, and their importance in Java. |
+| 02 | String Immutability | Learn why Strings are immutable and how modifications create new objects. |
+| 03 | String Comparison | Compare Strings using `equals()`, `equalsIgnoreCase()`, and `compareTo()`. |
+| 04 | String Concatenation | Combine Strings using the `+` operator and `concat()` method. |
+| 05 | String Methods | Explore commonly used String methods for searching, extracting, and modifying text. |
+| 06 | Character Methods | Use the Character class to classify and convert individual characters. |
+| 07 | StringBuilder | Understand mutable Strings and perform efficient modifications using StringBuilder. |
+| 08 | StringBuffer | Explore thread-safe String manipulation using StringBuffer. |
+| 09 | StringTokenizer | Split Strings into tokens using StringTokenizer. |
+| 10 | Common Mistakes | Understand common String-related mistakes and how to avoid them. |
+
+---
+
+# 💻 Practice Programs
+
+These programs demonstrate how Strings are used in practical applications.
+
+| No. | Program | Concepts Practiced |
+|:---:|---------|-------------------|
+| 01 | Username Validator | String validation and character checking |
+| 02 | Password Strength Checker | Character classification and validation |
+| 03 | Palindrome Checker | String reversal and comparison |
+| 04 | Word Counter | String splitting and counting |
+| 05 | Text Analyzer | Character, word, and sentence analysis |
+| 06 | Email Validator | String searching and validation |
+| 07 | Duplicate Word Finder | String manipulation and frequency checking |
+| 08 | Vowel and Consonant Counter | Character classification |
+| 09 | Sentence Formatter | StringBuilder and text manipulation |
+| 10 | Word Frequency Analyzer | Tokenization and frequency counting |
+
+---
+
+# 🎯 Skills Covered
+
+- String Handling
+- String Immutability
+- String Comparison
+- String Manipulation
+- Character Classification
+- StringBuilder
+- StringBuffer
+- StringTokenizer
+- Searching and Validation
+- Text Processing
+
+---
+
+# 📁 Folder Structure
 
 ```text
 06_Strings/
+│
 ├── README.md
-├── .gitignore
+│
 ├── Concepts/
-    ├── StringIntroduction.java
-    ├── StringDeclarationAndInitialization.java
-    ├── StringImmutability.java
-    ├── StringComparison.java
-    ├── StringMethods.java
-    ├── StringConcatenation.java
-    ├── StringBufferDemo.java
-    ├── StringBuilderDemo.java
-    ├── StringFormatting.java
-    ├── StringConversion.java
-    ├── StringTokenizerDemo.java
-    ├── CharacterMethodsDemo.java
-    ├── CommonMistakes.java
+│   ├── StringIntroduction.java
+│   ├── StringImmutability.java
+│   ├── StringComparison.java
+│   ├── StringConcatenation.java
+│   ├── StringMethods.java
+│   ├── CharacterMethodsDemo.java
+│   ├── StringBuilderDemo.java
+│   ├── StringBufferDemo.java
+│   ├── StringTokenizerDemo.java
+│   └── CommonMistakes.java
+│
 └── Problems/
-    ├── CustomerSupportTicketFormatter.java
-    ├── ContactInformationManager.java
-    ├── ProductSKUFormatter.java
-    ├── PasswordPolicyChecker.java
-    ├── CSVStudentRecordParser.java
-    ├── ApplicationLogAnalyzer.java
-    ├── ChatMessageFormatter.java
-    ├── InvoiceTextGenerator.java
-    ├── WebsiteAddressInspector.java
-    └── SurveyResponseAnalyzer.java
+    ├── UsernameValidator.java
+    ├── PasswordStrengthChecker.java
+    ├── PalindromeChecker.java
+    ├── WordCounter.java
+    ├── TextAnalyzer.java
+    ├── EmailValidator.java
+    ├── DuplicateWordFinder.java
+    ├── VowelConsonantCounter.java
+    ├── SentenceFormatter.java
+    └── WordFrequencyAnalyzer.java
 ```
 
-## Java Version
+---
 
-Use Java 17 or newer for all examples in this module. Some methods shown in `StringMethods.java`, such as `isBlank()`, `strip()`, `repeat()`, `lines()`, `formatted()`, and `translateEscapes()`, require newer Java versions.
+# 🚀 Learning Outcome
 
-## Learning Outcome
+After completing this module, we will be able to:
 
-You should be able to choose appropriate String APIs, understand immutable and mutable text handling, tokenize input, and build small text-processing programs.
+- Create and manipulate Strings
+- Understand String immutability
+- Compare and concatenate Strings
+- Use important String methods
+- Work with StringBuilder and StringBuffer
+- Process and analyze text
+- Build practical applications using Strings
 
-Next module: OOPs (Object-Oriented Programming)
+---
+
+⭐ **Next Module:** Object-Oriented Programming
