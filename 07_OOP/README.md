@@ -1,106 +1,145 @@
-# 07 - Object-Oriented Programming (OOP)
+# 📦 Object-Oriented Programming in Java
 
-A practical Java module covering the core principles and building blocks of object-oriented programming.
+<p align="center">
+  <strong>Learn • Practice • Apply</strong>
+</p>
 
-## What You'll Learn
+<p align="center">
+  This module explores the core principles of Object-Oriented Programming through concept-based programs and practical applications.
+</p>
 
-- Classes, objects, fields, methods, and constructors
-- Encapsulation and access control
-- Inheritance, `this`, and `super`
-- Method overloading, overriding, and runtime polymorphism
-- Abstraction, abstract classes, and interfaces
-- Static and final members
-- Association, aggregation, and composition
-- Common methods inherited from `Object`
+---
 
-## Concepts
+## 📖 What You'll Learn
 
-| File | Topic |
-|---|---|
-| ClassAndObject.java | Classes and objects |
-| FieldsAndMethods.java | Instance fields and methods |
-| Constructors.java | Constructor basics |
-| ConstructorOverloading.java | Constructor overloading and constructor chaining |
-| ThisKeyword.java | Current object reference |
-| Encapsulation.java | Private fields, getters, setters, validation |
-| Inheritance.java | Inheritance with `extends` |
-| SuperKeyword.java | Parent constructor and method access |
-| MethodOverloading.java | Compile-time method overloading |
-| MethodOverriding.java | Overriding inherited methods |
-| Polymorphism.java | Runtime polymorphism |
-| Abstraction.java | Abstract methods and classes |
-| AbstractClasses.java | Abstract class constructors and implementations |
-| Interfaces.java | Interface contracts and multiple implementation |
-| StaticMembers.java | Class-level fields and methods |
-| FinalKeyword.java | Final variables, methods, and classes |
-| Relationships.java | Association, aggregation, and composition |
-| AccessModifiers.java | Public, protected, package-private, and private |
-| ObjectClassMethods.java | `toString()`, `equals()`, and `hashCode()` |
+- Classes and Objects
+- Constructors
+- Encapsulation
+- Abstraction
+- Inheritance
+- Polymorphism
+- Method Overloading and Overriding
+- Interfaces and Abstract Classes
+- Static and Final Keywords
+- Access Modifiers
+- Object Relationships
 
-## Practice Programs
+---
 
-| File | Concepts Applied |
-|---|---|
-| BankAccountSystem.java | Encapsulation, constructors, validation |
-| LibraryManagementSystem.java | Classes, objects, state, and methods |
-| EmployeePayrollSystem.java | Abstract classes, inheritance, polymorphism |
-| VehicleRentalSystem.java | Abstraction and method overriding |
-| ShoppingCart.java | Objects, lists, and composition |
-| UniversityCourseRegistration.java | Association and object interaction |
-| HospitalStaffManagement.java | Inheritance and polymorphism |
-| FoodOrderingSystem.java | Interfaces and implementation |
-| HotelRoomBooking.java | Encapsulation and object behaviour |
-| SmartDeviceController.java | Interfaces and polymorphism |
+# 📚 Concepts
 
-## Folder Structure
+| No. | Topic | Description |
+|:---:|-------|-------------|
+| 01 | Classes and Objects | Understand classes, objects, fields, and methods. |
+| 02 | Constructors | Learn constructors, constructor overloading, and object initialization. |
+| 03 | This Keyword | Use `this` to refer to the current object. |
+| 04 | Encapsulation | Protect data using private fields and public getter and setter methods. |
+| 05 | Access Modifiers | Understand public, private, protected, and default access. |
+| 06 | Static Members | Explore static variables, methods, and blocks. |
+| 07 | Final Keyword | Understand final variables, methods, and classes. |
+| 08 | Inheritance | Reuse existing class properties and methods through inheritance. |
+| 09 | Super Keyword | Access parent class constructors, fields, and methods. |
+| 10 | Method Overloading | Define multiple methods with the same name but different parameters. |
+| 11 | Method Overriding | Redefine inherited methods in child classes. |
+| 12 | Polymorphism | Understand compile-time and runtime polymorphism. |
+| 13 | Abstraction | Hide implementation details and expose essential functionality. |
+| 14 | Abstract Classes | Define abstract classes and methods. |
+| 15 | Interfaces | Understand interfaces and their implementation. |
+| 16 | Object Class Methods | Explore methods such as `toString()`, `equals()`, and `hashCode()`. |
+| 17 | Relationships | Understand association, aggregation, and composition. |
+
+---
+
+# 💻 Practice Programs
+
+These programs demonstrate how OOP concepts are applied in practical systems.
+
+| No. | Program | Concepts Practiced |
+|:---:|---------|-------------------|
+| 01 | Bank Account System | Encapsulation and transaction management |
+| 02 | Employee Payroll System | Inheritance and polymorphism |
+| 03 | Food Ordering System | Classes, objects, and object relationships |
+| 04 | Hospital Staff Management | Inheritance and abstraction |
+| 05 | Hotel Room Booking | Encapsulation and object interaction |
+| 06 | Library Management System | Classes, objects, and composition |
+| 07 | Shopping Cart | Encapsulation and object relationships |
+| 08 | Smart Device Controller | Interfaces and polymorphism |
+| 09 | University Course Registration | Classes, objects, and association |
+
+---
+
+# 🎯 Skills Covered
+
+- Object-Oriented Programming
+- Classes and Objects
+- Constructors
+- Encapsulation
+- Inheritance
+- Polymorphism
+- Abstraction
+- Interfaces
+- Method Overloading
+- Method Overriding
+- Access Modifiers
+- Object Relationships
+- Code Reusability
+
+---
+
+# 📁 Folder Structure
 
 ```text
 07_OOP/
+│
 ├── README.md
-├── .gitignore
-├── ClassAndObject.java
-├── FieldsAndMethods.java
-├── Constructors.java
-├── ConstructorOverloading.java
-├── ThisKeyword.java
-├── Encapsulation.java
-├── Inheritance.java
-├── SuperKeyword.java
-├── MethodOverloading.java
-├── MethodOverriding.java
-├── Polymorphism.java
-├── Abstraction.java
-├── AbstractClasses.java
-├── Interfaces.java
-├── StaticMembers.java
-├── FinalKeyword.java
-├── Relationships.java
-├── AccessModifiers.java
-├── ObjectClassMethods.java
+│
+├── Concepts/
+│   ├── ClassAndObject.java
+│   ├── FieldsAndMethods.java
+│   ├── Constructors.java
+│   ├── ConstructorOverloading.java
+│   ├── ThisKeyword.java
+│   ├── SuperKeyword.java
+│   ├── Encapsulation.java
+│   ├── AccessModifiers.java
+│   ├── StaticMembers.java
+│   ├── FinalKeyword.java
+│   ├── Inheritance.java
+│   ├── MethodOverloading.java
+│   ├── MethodOverriding.java
+│   ├── Polymorphism.java
+│   ├── Abstraction.java
+│   ├── AbstractClasses.java
+│   ├── Interfaces.java
+│   ├── ObjectClassMethods.java
+│   └── Relationships.java
+│
 └── Problems/
     ├── BankAccountSystem.java
-    ├── LibraryManagementSystem.java
     ├── EmployeePayrollSystem.java
-    ├── VehicleRentalSystem.java
-    ├── ShoppingCart.java
-    ├── UniversityCourseRegistration.java
-    ├── HospitalStaffManagement.java
     ├── FoodOrderingSystem.java
+    ├── HospitalStaffManagement.java
     ├── HotelRoomBooking.java
-    └── SmartDeviceController.java
+    ├── LibraryManagementSystem.java
+    ├── ShoppingCart.java
+    ├── SmartDeviceController.java
+    └── UniversityCourseRegistration.java
 ```
 
-## Commenting Format
+---
 
-Every Java source file follows the agreed format:
-1. One `// Topic - N : Topic Name` heading at the top.
-2. A multiline file-level description.
-3. Simple, unnumbered section comments inside the code.
+# 🚀 Learning Outcome
 
-## Java Version
+After completing this module, we will be able to:
 
-Examples use Java 17-compatible syntax.
+- Design classes and create objects
+- Apply the four pillars of OOP
+- Implement inheritance and polymorphism
+- Use abstract classes and interfaces
+- Understand object relationships
+- Build reusable and maintainable applications
+- Develop real-world systems using OOP principles
 
-## Learning Outcome
+---
 
-After completing this module, you should be able to design classes, model real-world entities, protect object state, reuse code through inheritance, and apply abstraction and polymorphism in small Java applications.
+⭐ **Next Module:** Exception Handling
